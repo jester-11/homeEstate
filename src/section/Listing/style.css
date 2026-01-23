@@ -135,6 +135,9 @@
     .listingCard {
       position: static;
       box-shadow: none;
+      h2 {
+        text-align: center;
+      }
       .formWrapper {
         gap: 0.8rem;
         input,
