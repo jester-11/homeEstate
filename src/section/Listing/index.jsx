@@ -55,7 +55,7 @@ const Listing = () => {
         <div className="formWrapper">
           <div className="firstRow">
             {dropdownData.firstForm.map((formItem) => (
-              <div className="dropdownWrapper">
+              <div className="dropdownWrapper" key={formItem.name}>
                 <label htmlFor={formItem.name.toLowerCase()}>
                   {formItem.name}
                 </label>
@@ -75,8 +75,8 @@ const Listing = () => {
             ))}
           </div>
           <div className="secondRow">
-            {dropdownData.secondForm.map((formItem) => (
-              <div className="dropdownWrapper">
+            {dropdownData.secondForm.map((formItem, index) => (
+              <div className="dropdownWrapper" key={index}>
                 <label htmlFor={formItem.name.toLowerCase()}>
                   {formItem.name}
                 </label>

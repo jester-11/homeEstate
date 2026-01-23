@@ -10,7 +10,7 @@ const Brand = () => {
     <section className="brandLogos">
       <div className="brandWrapper">
         {brandImages.map((img, index) => (
-          <div className="imgWrapper">
+          <div className="imgWrapper" key={index}>
             <img src={img} alt="" key={index} />
           </div>
         ))}

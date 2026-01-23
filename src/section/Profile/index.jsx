@@ -10,22 +10,22 @@ const Profile = () => {
     {
       name: "Facebook",
       icon: <FaFacebook />,
-      link: "",
+      link: "https://www.facebook.com/",
     },
     {
       name: "Instagram",
       icon: <FaInstagram />,
-      link: "",
+      link: "https://www.instagram.com/",
     },
     {
       name: "LinkendIn",
       icon: <FaLinkedin />,
-      link: "",
+      link: "https://www.linkedin.com",
     },
     {
       name: "Yelp",
       icon: <FaYelp />,
-      link: "",
+      link: "http://yelp.com/",
     },
   ];
   return (
@@ -43,10 +43,11 @@ const Profile = () => {
           <div className="socials">
             {socialLink.map((social, index) => (
               <a
-                href="https://www.instagram.com/yourusername"
+                href={social.link}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Instagram"
+                aria-label={social.name}
+                key={index}
               >
                 {social.icon}
               </a>
