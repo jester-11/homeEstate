@@ -45,7 +45,9 @@ const Footer = () => {
           </a>
         ))}
       </div>
-      <span>Copyright © 2023 Marci METZGER Homes - All Rights Reserved</span>
+      <span className="copyright">
+        Copyright © 2023 Marci METZGER Homes - All Rights Reserved
+      </span>
     </footer>
   );
 };

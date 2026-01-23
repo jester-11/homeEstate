@@ -137,6 +137,10 @@
       box-shadow: none;
       .formWrapper {
         gap: 0.8rem;
+        input,
+        select {
+          padding: 15px 5px;
+        }
         .firstRow,
         .secondRow {
           flex-direction: column;
@@ -149,7 +153,8 @@
             gap: 0.2rem;
           }
           .searchBtn {
-            margin-top: 1rem;
+            margin-top: 1.3rem;
+            font-size: 1rem;
           }
         }
       }

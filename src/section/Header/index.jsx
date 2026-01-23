@@ -68,17 +68,17 @@ const Header = () => {
             </a>
           </li>
           <li>
-            <a href="#about" onClick={closeNav}>
+            <a href="" onClick={closeNav}>
               About
             </a>
           </li>
           <li>
-            <a href="#services" onClick={closeNav}>
+            <a href="" onClick={closeNav}>
               Services
             </a>
           </li>
           <li>
-            <a href="#contact" onClick={closeNav}>
+            <a href="" onClick={closeNav}>
               Contact
             </a>
           </li>
