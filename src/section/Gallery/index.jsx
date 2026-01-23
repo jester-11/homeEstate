@@ -20,7 +20,7 @@ const Gallery = () => {
   return (
     <section className="gallerySection">
       <div className="swiperWrapper">
-        <h2>Gallery Section</h2>
+        <h2>Photo Gallery</h2>
         <Swiper
           modules={[Navigation, Pagination, Mousewheel]}
           spaceBetween={20}
