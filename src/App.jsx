@@ -9,6 +9,7 @@ import Services from "./section/Services";
 import Profile from "./section/Profile";
 import Contact from "./section/Contact";
 import Footer from "./section/Footer";
+import FAQ from "./section/FAQ";
 
 const App = () => {
   return (
@@ -23,6 +24,7 @@ const App = () => {
       <Brand />
       <Services />
       <Profile />
+      <FAQ />
       <Contact />
       <Footer />
     </div>
