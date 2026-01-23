@@ -1,0 +1,37 @@
+.footerSection {
+  height: 30vh;
+  background-color: #242424;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 10px;
+
+  span {
+    text-align: center;
+  }
+
+  .arrow {
+    transform: translateY(-35px);
+    font-size: 2.5rem;
+    color: #242424;
+  }
+  .socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    width: 100%;
+    margin-bottom: 1.5rem;
+
+    a {
+      font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+      color: #f5f5f5;
+      transition: all 0.1s ease-in-out;
+    }
+
+    a:hover {
+      color: #ab8585;
+      transform: scale(0.95);
+    }
+  }
+}

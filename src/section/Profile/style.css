@@ -1,0 +1,190 @@
+.profileSection {
+  display: flex;
+  align-items: center;
+  height: 90vh;
+  padding: 4rem 10% 0;
+  background-color: #242424;
+
+  .profileWrapper {
+    display: flex;
+    height: fit-content;
+    width: 78%;
+    margin: 0 auto;
+    padding-bottom: 3rem;
+    background-color: #292929;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    border-radius: 8px;
+
+    .rightSection {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 40%;
+      height: 100%;
+      padding: 10px;
+
+      .imgWrapper {
+        width: 70%;
+        height: auto;
+        border-radius: 100%;
+        transform: translateY(-5rem);
+        background-color: rgb(120, 92, 22);
+        padding: 0 1px 1px 1px;
+
+        img {
+          max-width: 100%;
+          border-radius: 100%;
+        }
+      }
+
+      .info {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+        transform: translateY(-2rem);
+
+        h4 {
+          font-size: clamp(1.2rem, 2.5vw, 1.75rem);
+          font-family: "Cinzel", Georgia, serif;
+          text-align: center;
+        }
+
+        span {
+          font-size: clamp(1rem, 2vw, 1.3rem);
+          font-family: "Source Sans Pro", Arial, sans-serif;
+          text-align: center;
+        }
+
+        p {
+          font-size: clamp(0.85rem, 1.8vw, 1rem);
+          font-family: "Source Sans Pro", Arial, sans-serif;
+        }
+      }
+
+      .socials {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+        width: 100%;
+        margin-top: 1rem;
+
+        a {
+          font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+          color: #f5f5f5;
+          transition: all 0.1s ease-in-out;
+        }
+
+        a:hover {
+          color: #ab8585;
+          transform: scale(0.95);
+        }
+      }
+    }
+
+    .leftSection {
+      width: 60%;
+      height: 100%;
+      padding: clamp(24px, 4vw, 40px) clamp(20px, 4vw, 70px);
+
+      h2 {
+        font-size: clamp(2rem, 4vw, 3rem);
+        font-family: "Cinzel", Georgia, serif;
+      }
+
+      p {
+        font-size: clamp(0.9rem, 2vw, 1rem);
+        font-family: "Source Sans Pro", Arial, sans-serif;
+        letter-spacing: 1px;
+        line-height: 1.9;
+        margin-top: 4rem;
+      }
+
+      button {
+        padding: 5px 10px;
+        margin-top: 3rem;
+        width: 15rem;
+        height: 2.5rem;
+        font-size: clamp(0.9rem, 2vw, 1rem);
+        border-radius: 10px;
+        outline: none;
+        border: none;
+        transition: transform 0.2s ease-in-out;
+        cursor: pointer;
+      }
+
+      button:hover {
+        transform: translateY(-3px);
+      }
+    }
+  }
+}
+
+.profileWrapper .rightSection::after {
+  content: "";
+  position: absolute;
+  left: 100%;
+  top: 60px;
+  height: 80%;
+  width: 2px;
+
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(171, 133, 133, 0.8),
+    transparent
+  );
+
+  filter: blur(2px);
+  opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+  .profileSection {
+    height: fit-content;
+    padding: 2rem 10%;
+    .profileWrapper {
+      flex-direction: column;
+      width: 100%;
+      height: fit-content;
+      margin-top: 4rem;
+
+      .rightSection {
+        width: 100%;
+        padding-bottom: 40px;
+        span {
+          text-align: center;
+        }
+      }
+
+      .leftSection {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        padding: 40px 20px 0px;
+
+        h2 {
+          font-size: 2.2rem;
+          text-align: center;
+        }
+        p {
+          text-align: justify;
+          margin-top: 1rem;
+        }
+        button {
+          margin-top: 2rem;
+        }
+      }
+    }
+  }
+
+  .profileWrapper .rightSection::after {
+    left: 8%;
+    top: 100%;
+    width: 80%;
+    height: 2px;
+  }
+}
